@@ -1,0 +1,40 @@
+.social-bar {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 50;
+}
+
+.social-bar__item {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease;
+}
+
+.social-bar__item:hover {
+  transform: scale(1.08);
+}
+
+.social-bar__item--whatsapp {
+  background: #002A31;
+}
+
+.social-bar__item--facebook {
+  background: #1877f2;
+}
+
+.social-bar__item--instagram {
+  background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%) ;
+}
+
+.social-bar__item--share {
+  background: #ffc23c;
+}

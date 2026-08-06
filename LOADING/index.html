@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>KARMA — Página de carga</title>
+	<style>
+		html, body {
+			margin: 0;
+			padding: 0;
+			height: 100%;
+			background: #000000;
+		}
+
+		/* Contenedor centrado: logo + loader */
+		.preload-wrap {
+			position: fixed;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			z-index: 100;
+		}
+
+		/* Logo KARMA central (invertido = blanco */
+		.karma-logo {
+			width: 320px;
+			max-width: 70vw;
+			height: auto;
+			margin-bottom: 36px;
+			filter: invert(1);
+		}
+
+		/* ---------pre carga--------------------------------------*/
+		.loader {
+			position: relative;
+			width: 220px;
+			height: 44px;
+			opacity: 0.9;
+		}
+		#movingBallG {
+			position: relative;
+			width: 220px;
+			height: 44px;
+		}
+		.movingBallLineG {
+			position: absolute;
+			left: 0px;
+			top: 50%;
+			height: 1px;
+			width: 220px;
+			background: rgba(255,255,255,0.21);
+		}
+		.movingBallG {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 44px;
+			height: 44px;
+			animation-name: bounce_movingBallG;
+			animation-duration: 3s;
+			animation-iteration-count: infinite;
+			animation-timing-function: ease-in-out;
+		}
+		.movingBallG img {
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+			display: block;
+			/* animcacion) */
+			animation-name: face_direction;
+			animation-duration: 3s;
+			animation-iteration-count: infinite;
+			animation-timing-function: ease-in-out;
+		}
+
+		/* Movimiento de izquierda a derecha y vuelta */
+		@keyframes bounce_movingBallG {
+			0%   { left: 0px; }
+			50%  { left: 176px; } /* 220 (línea) - 44 (kaiju) */
+			100% { left: 0px; }
+		}
+
+		/* Voltea el kaiju para que mire hacia donde avanza */
+		@keyframes face_direction {
+			0%   { transform: scaleX(0); }   /* giro en el extremo izquierdo */
+			5%   { transform: scaleX(-1); }  /* mira derecha mientras avanza */
+			45%  { transform: scaleX(-1); }
+			50%  { transform: scaleX(0); }   /* giro en el extremo derecho */
+			55%  { transform: scaleX(1); }   /* mira izquierda mientras vuelve */
+			95%  { transform: scaleX(1); }
+			100% { transform: scaleX(0); }   /* giro en el extremo izquierdo */
+		}
+	</style>
+</head>
+<body>
+
+	<div class="preload-wrap">
+		<!-- Logo central -->
+		<img class="karma-logo" src="IMG/Karma.png" alt="KARMA">
+
+		<!-- Loader: kaiju que rebota y mira hacia donde va -->
+		<div class="loader">
+			<div id="movingBallG">
+				<div class="movingBallLineG"></div>
+				<div id="movingBallG_1" class="movingBallG">
+					<img src="IMG/Karma_Kaiju_2.png" alt="cargando">
+				</div>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>
