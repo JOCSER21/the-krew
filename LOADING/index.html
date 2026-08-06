@@ -3,13 +3,13 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>KARMA — Página de carga</title>
+	<title>The Krew — Página de carga</title>
 	<style>
 		html, body {
 			margin: 0;
 			padding: 0;
 			height: 100%;
-			background: #000000;
+			background: #2C0A0D;
 		}
 
 		/* Contenedor centrado: logo + loader */
@@ -24,13 +24,34 @@
 			z-index: 100;
 		}
 
-		/* Logo KARMA central (invertido = blanco */
-		.karma-logo {
-			width: 320px;
-			max-width: 70vw;
-			height: auto;
+		/* Logo central: mascota + wordmark, ambos en color crema */
+		.krew-logo {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 16px;
 			margin-bottom: 36px;
-			filter: invert(1);
+		}
+
+		.krew-logo__mascot {
+			width: 160px;
+			max-width: 40vw;
+			height: auto;
+		}
+
+		.krew-logo__wordmark {
+			width: 260px;
+			max-width: 60vw;
+			height: 70px;
+			background-color: #F7E9D4;
+			-webkit-mask-image: url('IMG/wordmark-wine.png');
+			mask-image: url('IMG/wordmark-wine.png');
+			-webkit-mask-size: contain;
+			mask-size: contain;
+			-webkit-mask-repeat: no-repeat;
+			mask-repeat: no-repeat;
+			-webkit-mask-position: center;
+			mask-position: center;
 		}
 
 		/* ---------pre carga--------------------------------------*/
@@ -51,7 +72,7 @@
 			top: 50%;
 			height: 1px;
 			width: 220px;
-			background: rgba(255,255,255,0.21);
+			background: rgba(247,233,212,0.21);
 		}
 		.movingBallG {
 			position: absolute;
@@ -79,11 +100,11 @@
 		/* Movimiento de izquierda a derecha y vuelta */
 		@keyframes bounce_movingBallG {
 			0%   { left: 0px; }
-			50%  { left: 176px; } /* 220 (línea) - 44 (kaiju) */
+			50%  { left: 176px; } /* 220 (línea) - 44 (mascota) */
 			100% { left: 0px; }
 		}
 
-		/* Voltea el kaiju para que mire hacia donde avanza */
+		/* Voltea la mascota para que mire hacia donde avanza */
 		@keyframes face_direction {
 			0%   { transform: scaleX(0); }   /* giro en el extremo izquierdo */
 			5%   { transform: scaleX(-1); }  /* mira derecha mientras avanza */
@@ -98,15 +119,18 @@
 <body>
 
 	<div class="preload-wrap">
-		<!-- Logo central -->
-		<img class="karma-logo" src="IMG/Karma.png" alt="KARMA">
+		<!-- Logo central: mascota + wordmark -->
+		<div class="krew-logo">
+			<img class="krew-logo__mascot" src="IMG/mascot-cream.png" alt="The Krew">
+			<span class="krew-logo__wordmark" role="img" aria-label="THE KREW"></span>
+		</div>
 
-		<!-- Loader: kaiju que rebota y mira hacia donde va -->
+		<!-- Loader: mascota que rebota y mira hacia donde va -->
 		<div class="loader">
 			<div id="movingBallG">
 				<div class="movingBallLineG"></div>
 				<div id="movingBallG_1" class="movingBallG">
-					<img src="IMG/Karma_Kaiju_2.png" alt="cargando">
+					<img src="IMG/mascot-cream.png" alt="cargando">
 				</div>
 			</div>
 		</div>
