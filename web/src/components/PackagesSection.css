@@ -8,7 +8,6 @@
   background: var(--bg-cream);
   color: var(--ink);
   border-radius: 4px;
-  overflow: hidden;
 }
 
 .packages__row {
@@ -31,7 +30,12 @@
 
 .packages__item {
   position: relative;
+  z-index: 1;
   border-bottom: 1px solid rgba(44, 10, 13, 0.12);
+}
+
+.packages__item:hover {
+  z-index: 2;
 }
 
 .packages__trigger {
@@ -106,10 +110,12 @@
   color: var(--ink-dim);
 }
 
-/* Floating badge: only appears while hovering its own row */
+/* Floating badge: only appears while hovering its own row. Opens
+   downward (not upward) so it overlaps the row below it — never the
+   head labels or the page background above the section. */
 .packages__badge {
   position: absolute;
-  bottom: calc(100% + 14px);
+  top: calc(100% + 14px);
   left: 50%;
   width: 200px;
   padding: 16px;
@@ -131,7 +137,7 @@
 .packages__badge::after {
   content: '';
   position: absolute;
-  top: 100%;
+  bottom: 100%;
   left: 28px;
   width: 1px;
   height: 14px;
