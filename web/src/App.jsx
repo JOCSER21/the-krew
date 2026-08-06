@@ -1,6 +1,4 @@
-import logo from './assets/brand/Karma.png';
-import kaiju1 from './assets/brand/Karma_Kaiju_1.png';
-import kaiju2 from './assets/brand/Karma_Kaiju_2.png';
+import mascotCream from './assets/brand/mascot-cream.png';
 import CardGrid from './components/CardGrid';
 import PackagesSection from './components/PackagesSection';
 import SocialBar from './components/SocialBar';
@@ -8,22 +6,19 @@ import './App.css';
 
 const projects = [
   {
-    image: kaiju1,
     tag: 'Branding',
-    title: 'Identidad Kaiju',
-    description: 'Sistema visual punk para una marca que rompe reglas.',
+    title: 'Próximamente',
+    description: 'Los primeros casos de The Krew están en construcción.',
   },
   {
-    image: kaiju2,
     tag: 'Social Media',
-    title: 'Campaña Lanzamiento',
-    description: 'Contenido para redes que generó +2M de impresiones.',
+    title: 'Próximamente',
+    description: 'Los primeros casos de The Krew están en construcción.',
   },
   {
-    image: logo,
     tag: 'Diseño Web',
-    title: 'Sitio KARMA',
-    description: 'Experiencia digital oscura y directa, sin relleno.',
+    title: 'Próximamente',
+    description: 'Los primeros casos de The Krew están en construcción.',
   },
 ];
 
@@ -31,13 +26,16 @@ function App() {
   return (
     <>
       <header className="site-header">
-        <img src={logo} className="site-header__logo" alt="KARMA" />
+        <div className="brand-lockup">
+          <img src={mascotCream} className="brand-lockup__mascot" alt="" />
+          <span className="brand-lockup__wordmark" role="img" aria-label="THE KREW" />
+        </div>
       </header>
 
       <main className="container">
         <section className="hero-section">
           <h1>Trabajo que deja huella</h1>
-          <p>Agencia creativa. Branding, contenido y campañas con actitud.</p>
+          <p>Agencia de marketing. Contenido, campañas y crecimiento con actitud.</p>
         </section>
 
         <section className="work-section">
