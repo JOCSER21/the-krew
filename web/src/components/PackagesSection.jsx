@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import mascotWine from '../assets/brand/mascot-wine.png';
 import { packages } from '../data/packages';
 import './PackagesSection.css';
 
@@ -10,7 +11,7 @@ export default function PackagesSection() {
       <div className="packages__head packages__row">
         <span>Paquete</span>
         <span>Promesa</span>
-        <span>Duración</span>
+        <span>Precio</span>
       </div>
 
       {packages.map((pkg) => {
@@ -18,7 +19,7 @@ export default function PackagesSection() {
         return (
           <div className="packages__item" key={pkg.id}>
             <div className={`packages__badge packages__badge--${pkg.badgeColor}`}>
-              <span className="packages__badge-mark">K.</span>
+              <img src={mascotWine} className="packages__badge-mark" alt="" />
               <p className="packages__badge-label">
                 {pkg.featured ? 'Paquete recomendado' : `Paquete · ${pkg.tier}`}
               </p>
@@ -39,12 +40,13 @@ export default function PackagesSection() {
                 <em>{pkg.tier}</em>
               </span>
               <span className="packages__promise">{pkg.promise}</span>
-              <span className="packages__duration">{pkg.duration}</span>
+              <span className="packages__price">
+                {pkg.price} <em>{pkg.priceUnit}</em>
+              </span>
             </button>
 
             {isOpen && (
               <div className="packages__details">
-                <p className="packages__hours">{pkg.hours}</p>
                 <ul>
                   {pkg.deliverables.map((item) => (
                     <li key={item}>{item}</li>
