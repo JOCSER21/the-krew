@@ -1,12 +1,21 @@
-:root {
-  --bg: #0a0a0a;
-  --bg-soft: #141414;
-  --text: #f2f2f2;
-  --text-dim: #a8a8a8;
-  --accent: #ff2d2d;
-  --border: #2a2a2a;
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('./assets/fonts/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
-  --sans: 'Archivo Black', system-ui, 'Segoe UI', Roboto, sans-serif;
+:root {
+  --bg: #2C0A0D;
+  --bg-soft: #3A0F13;
+  --bg-cream: #FDF2E1;
+  --text: #F7E9D4;
+  --text-dim: #C9B79E;
+  --accent: #6E1620;
+  --border: rgba(247, 233, 212, 0.16);
+
+  --sans: 'Bebas Neue', system-ui, 'Segoe UI', Roboto, sans-serif;
   --body: system-ui, 'Segoe UI', Roboto, sans-serif;
 
   font: 16px/1.5 var(--body);
