@@ -5,7 +5,7 @@ export default function CardGrid({ items }) {
   return (
     <div className="card-grid">
       {items.map((item) => (
-        <ContentCard key={item.title} {...item} />
+        <ContentCard key={item.id ?? item.title} {...item} />
       ))}
     </div>
   );

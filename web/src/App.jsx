@@ -6,16 +6,19 @@ import './App.css';
 
 const projects = [
   {
+    id: 'branding',
     tag: 'Branding',
     title: 'Próximamente',
     description: 'Los primeros casos de The Krew están en construcción.',
   },
   {
+    id: 'social-media',
     tag: 'Social Media',
     title: 'Próximamente',
     description: 'Los primeros casos de The Krew están en construcción.',
   },
   {
+    id: 'diseno-web',
     tag: 'Diseño Web',
     title: 'Próximamente',
     description: 'Los primeros casos de The Krew están en construcción.',

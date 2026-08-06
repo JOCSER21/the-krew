@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import mascotWine from '../assets/brand/mascot-wine.png';
 import { packages } from '../data/packages';
 import './PackagesSection.css';
 
@@ -19,7 +18,7 @@ export default function PackagesSection() {
         return (
           <div className="packages__item" key={pkg.id}>
             <div className={`packages__badge packages__badge--${pkg.badgeColor}`}>
-              <img src={mascotWine} className="packages__badge-mark" alt="" />
+              <span className="packages__badge-mark" role="img" aria-label="" />
               <p className="packages__badge-label">
                 {pkg.featured ? 'Paquete recomendado' : `Paquete · ${pkg.tier}`}
               </p>
