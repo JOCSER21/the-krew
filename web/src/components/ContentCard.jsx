@@ -6,7 +6,11 @@ export default function ContentCard({ image, tag, title, description, href }) {
   return (
     <Wrapper className="content-card" href={href}>
       <div className="content-card__media">
-        <img src={image} alt={title} loading="lazy" />
+        {image ? (
+          <img src={image} alt={title} loading="lazy" />
+        ) : (
+          <div className="content-card__placeholder" aria-hidden="true" />
+        )}
       </div>
       <div className="content-card__body">
         {tag && <span className="content-card__tag">{tag}</span>}
