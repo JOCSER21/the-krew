@@ -3,7 +3,7 @@ import './SocialBar.css';
 const links = [
   {
     name: 'WhatsApp',
-    href: 'https://wa.me/+56969023559',
+    href: 'https://wa.me/+593992756322',
     className: 'social-bar__item--whatsapp',
     icon: (
       <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff">
@@ -13,7 +13,7 @@ const links = [
   },
   {
     name: 'Facebook',
-    href: 'https://facebook.com',
+    href: 'https://www.facebook.com/profile.php?id=61591612276570',
     className: 'social-bar__item--facebook',
     icon: (
       <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff">
@@ -23,13 +23,36 @@ const links = [
   },
   {
     name: 'Instagram',
-    href: 'https://www.instagram.com/k.arma.mkt/',
+    href: 'https://www.instagram.com/the.krew.agcy/',
     className: 'social-bar__item--instagram',
     icon: (
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="1.8">
         <rect x="3" y="3" width="18" height="18" rx="5" />
         <circle cx="12" cy="12" r="4" />
         <circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none" />
+      </svg>
+    ),
+  },
+  {
+    name: 'Sitio web',
+    href: 'https://thekrewmkt.com',
+    className: 'social-bar__item--web',
+    icon: (
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="1.8">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M3 12h18" />
+        <path d="M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9s1.3-6.4 3.8-9z" />
+      </svg>
+    ),
+  },
+  {
+    name: 'Email',
+    href: 'mailto:contacto@thekrewmkt.com',
+    className: 'social-bar__item--email',
+    icon: (
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" strokeWidth="1.8">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 7l9 6 9-6" />
       </svg>
     ),
   },
@@ -52,7 +75,7 @@ export default function SocialBar() {
   const handleShare = async (event) => {
     event.preventDefault();
     if (navigator.share) {
-      await navigator.share({ title: 'KARMA AGENCY', url: window.location.href });
+      await navigator.share({ title: 'THE KREW', url: window.location.href });
     } else {
       await navigator.clipboard.writeText(window.location.href);
     }

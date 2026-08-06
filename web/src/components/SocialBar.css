@@ -35,6 +35,14 @@
   background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%) ;
 }
 
+.social-bar__item--web {
+  background: var(--accent);
+}
+
+.social-bar__item--email {
+  background: #2C0A0D;
+}
+
 .social-bar__item--share {
   background: #ffc23c;
 }
