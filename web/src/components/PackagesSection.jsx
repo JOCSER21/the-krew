@@ -44,15 +44,16 @@ export default function PackagesSection() {
               </span>
             </button>
 
-            {isOpen && (
-              <div className="packages__details">
-                <ul>
-                  {pkg.deliverables.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
+            <div
+              className={`packages__details${isOpen ? ' packages__details--open' : ''}`}
+              aria-hidden={!isOpen}
+            >
+              <ul>
+                {pkg.deliverables.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         );
       })}
