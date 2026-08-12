@@ -1,13 +1,6 @@
 import BrandMark from './BrandMark';
+import { navLinks } from '../data/navLinks';
 import './Footer.css';
-
-const navLinks = [
-  { href: '#inicio', label: 'Inicio' },
-  { href: '#proyectos', label: 'Proyectos' },
-  { href: '#proceso', label: 'Cómo trabajamos' },
-  { href: '#paquetes', label: 'Paquetes' },
-  { href: '#contacto', label: 'Contacto' },
-];
 
 const contactLinks = [
   { label: 'WhatsApp', href: 'https://wa.me/+593992756322' },

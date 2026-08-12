@@ -99,10 +99,12 @@
     border-bottom: 1px solid var(--border);
     max-height: 0;
     overflow: hidden;
+    visibility: hidden;
   }
 
   .site-nav--open {
     max-height: 300px;
+    visibility: visible;
   }
 
   .site-nav a {
@@ -113,6 +115,6 @@
 
 @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
   .site-nav {
-    transition: max-height 0.3s ease;
+    transition: max-height 0.3s ease, visibility 0.3s ease;
   }
 }

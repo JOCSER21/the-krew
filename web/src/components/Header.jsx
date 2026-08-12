@@ -1,14 +1,7 @@
 import { useEffect, useState } from 'react';
 import BrandMark from './BrandMark';
+import { navLinks } from '../data/navLinks';
 import './Header.css';
-
-const navLinks = [
-  { href: '#inicio', label: 'Inicio' },
-  { href: '#proyectos', label: 'Proyectos' },
-  { href: '#proceso', label: 'Cómo trabajamos' },
-  { href: '#paquetes', label: 'Paquetes' },
-  { href: '#contacto', label: 'Contacto' },
-];
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
