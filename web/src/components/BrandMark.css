@@ -1,0 +1,27 @@
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-lockup__mascot {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.brand-lockup__wordmark {
+  display: block;
+  width: 120px;
+  aspect-ratio: 2526 / 1096;
+  background-color: var(--text);
+  -webkit-mask-image: url('../assets/brand/wordmark-wine.png');
+  mask-image: url('../assets/brand/wordmark-wine.png');
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: left center;
+  mask-position: left center;
+}

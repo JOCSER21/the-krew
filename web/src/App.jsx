@@ -1,4 +1,4 @@
-import mascotCream from './assets/brand/mascot-cream.png';
+import Header from './components/Header';
 import CardGrid from './components/CardGrid';
 import PackagesSection from './components/PackagesSection';
 import SocialBar from './components/SocialBar';
@@ -28,12 +28,7 @@ const projects = [
 function App() {
   return (
     <>
-      <header className="site-header">
-        <div className="brand-lockup">
-          <img src={mascotCream} className="brand-lockup__mascot" alt="" />
-          <span className="brand-lockup__wordmark" role="img" aria-label="THE KREW" />
-        </div>
-      </header>
+      <Header />
 
       <main className="container">
         <section className="hero-section">
