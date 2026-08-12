@@ -1,0 +1,56 @@
+.cta {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.cta__title {
+  font-size: 32px;
+}
+
+.cta__subtitle {
+  font-size: 16px;
+}
+
+.cta__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-family: var(--sans);
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta__button {
+    transition: transform 0.2s ease;
+  }
+
+  .cta__button:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.cta__button--whatsapp {
+  background: var(--accent);
+  color: #fff;
+}
+
+.cta__button--email {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
