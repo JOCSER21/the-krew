@@ -10,22 +10,16 @@ import './App.css';
 
 const projects = [
   {
-    id: 'branding',
+    id: 'hosteria-nantu',
     tag: 'Branding',
-    title: 'Próximamente',
-    description: 'Los primeros casos de The Krew están en construcción.',
+    title: 'Hostería Nantu',
+    description: 'Cambio de marca completo, de la identidad visual a la gestión de sus redes sociales.',
   },
   {
-    id: 'social-media',
-    tag: 'Social Media',
-    title: 'Próximamente',
-    description: 'Los primeros casos de The Krew están en construcción.',
-  },
-  {
-    id: 'diseno-web',
-    tag: 'Diseño Web',
-    title: 'Próximamente',
-    description: 'Los primeros casos de The Krew están en construcción.',
+    id: 'super-centro-oferton',
+    tag: 'E-commerce',
+    title: 'Súper Centro Ofertón',
+    description: 'Tienda online para vender sus productos, más la gestión de sus redes sociales.',
   },
 ];
 
@@ -36,8 +30,8 @@ function App() {
 
       <main className="container">
         <section className="hero-section" id="inicio">
-          <h1>Trabajo que deja huella</h1>
-          <p>Agencia de marketing. Contenido, campañas y crecimiento con actitud.</p>
+          <h1>Te explicamos el marketing en tu idioma</h1>
+          <p>Y te mostramos los resultados. Que entiendas lo que pagas y veas lo que produce.</p>
         </section>
 
         <Reveal as="section" className="work-section" id="proyectos">
