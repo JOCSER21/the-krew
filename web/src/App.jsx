@@ -2,6 +2,7 @@ import Header from './components/Header';
 import CardGrid from './components/CardGrid';
 import Reveal from './components/Reveal';
 import ProcessSection from './components/ProcessSection';
+import ServicesSection from './components/ServicesSection';
 import PackagesSection from './components/PackagesSection';
 import CtaSection from './components/CtaSection';
 import Footer from './components/Footer';
@@ -44,6 +45,11 @@ function App() {
           <ProcessSection />
         </Reveal>
       </main>
+
+      <Reveal as="section" className="services-section" id="servicios">
+        <h2 className="services-section__title">Servicios</h2>
+        <ServicesSection />
+      </Reveal>
 
       <Reveal as="section" className="packages-section" id="paquetes">
         <h2 className="packages-section__title">Paquetes de servicio</h2>
