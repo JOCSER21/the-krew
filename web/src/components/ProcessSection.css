@@ -1,0 +1,38 @@
+.process {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.process__step {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.process__number {
+  font-family: var(--sans);
+  font-size: 32px;
+  color: var(--accent);
+}
+
+.process__title {
+  font-size: 18px;
+}
+
+.process__description {
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+@media (max-width: 900px) {
+  .process {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .process {
+    grid-template-columns: 1fr;
+  }
+}
