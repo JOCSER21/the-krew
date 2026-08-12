@@ -1,6 +1,10 @@
 import Header from './components/Header';
 import CardGrid from './components/CardGrid';
+import Reveal from './components/Reveal';
+import ProcessSection from './components/ProcessSection';
 import PackagesSection from './components/PackagesSection';
+import CtaSection from './components/CtaSection';
+import Footer from './components/Footer';
 import SocialBar from './components/SocialBar';
 import './App.css';
 
@@ -31,22 +35,32 @@ function App() {
       <Header />
 
       <main className="container">
-        <section className="hero-section">
+        <section className="hero-section" id="inicio">
           <h1>Trabajo que deja huella</h1>
           <p>Agencia de marketing. Contenido, campañas y crecimiento con actitud.</p>
         </section>
 
-        <section className="work-section">
+        <Reveal as="section" className="work-section" id="proyectos">
           <h2>Proyectos</h2>
           <CardGrid items={projects} />
-        </section>
+        </Reveal>
+
+        <Reveal as="section" className="process-section" id="proceso">
+          <h2 className="process-section__title">Cómo trabajamos</h2>
+          <ProcessSection />
+        </Reveal>
       </main>
 
-      <section className="packages-section">
+      <Reveal as="section" className="packages-section" id="paquetes">
         <h2 className="packages-section__title">Paquetes de servicio</h2>
         <PackagesSection />
-      </section>
+      </Reveal>
 
+      <Reveal as="section" className="cta-section" id="contacto">
+        <CtaSection />
+      </Reveal>
+
+      <Footer />
       <SocialBar />
     </>
   );
